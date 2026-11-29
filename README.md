@@ -6,6 +6,7 @@
 Version 21 introduces a new Photo page, expanded AI tools, improved Fusion graphics, Fairlight track management and deeper integration with external AI assistants. Suitable for filmmakers, colorists, editors and content creators working on narrative, commercial and online projects.
 
 ---
+[![ ](https://img.shields.io/badge/%E2%AC%87-Download-00AEEF?style=for-the-badge)](../../releases/latest))
 
 ### Key Features
 
